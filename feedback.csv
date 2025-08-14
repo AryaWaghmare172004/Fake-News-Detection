@@ -1,0 +1,8 @@
+text,label,feedback
+Fake news example,Fake,Incorrect
+"NEW DELHI: Federal Bureau of Investigation chief Kash Patel  ..
+
+Read more at:
+http://timesofindia.indiatimes.com/articleshow/120501995.cms?utm_source=contentofinterest&utm_medium=text&utm_campaign=cppst",Fake,Fake,Yes
+"Strong Message From UN Security Council After Pahalgam Terror AttackThe 15-nation Council issued a Press Statement in which the members ""condemned in the strongest terms the terrorist attack in Jammu and Kashmir"" on April 22.
+",Fake,Real,Yes
